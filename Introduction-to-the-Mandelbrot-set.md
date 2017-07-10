@@ -1,3 +1,5 @@
+![The Mandelbrot set](https://www.informatik.uni-leipzig.de/~meiler/Schuelerseiten.dir/DPlotzki/bilder/mdbkoord.gif)
+
 The Mandelbrot set consists of complex numbers. It is drawn on a coordinate system with the real part on the x-axis and the imaginary part on the y-axis.
 Each point on the complex plane can be checked with the following formula, if it belongs to the Mandelbrot set:\
 ![zn=zn^2+c](https://wikimedia.org/api/rest_v1/media/math/render/svg/ea17613cecf92dbe8bb5f464a3862b08678ecd08)
@@ -54,4 +56,5 @@ Let's take the point (-1.45|0i) in this last example. We generate following list
 
 In this case the points jump between all sorts of values, but the list doesn't go towards infinity. This list behaves _chaotic_, or the periodicity is too high to be determined.\
 \
-To draw the Mandelbrot set in a coordinate system, we have to iterate each point in the complex plane. If a point converges, it will be drawn black, because it belongs to the Mandelbrot set.
+To draw the Mandelbrot set in a coordinate system, we have to iterate each point in the complex plane. If a point converges, it will be drawn black, because it belongs to the Mandelbrot set. If a point is divergent, it will be drawn white. When we do this for enough points in the complex plane, we can see a image similar to the image at the top of the page.\
+In this example, we iterate the points 10000 times, which is plenty. The more iterations we do, the more accurate the image will be. But a high number of iterations can take a lot of computing time, so that generating an accurate graphical presentation can take quite a bit of time.
